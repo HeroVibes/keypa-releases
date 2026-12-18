@@ -1,43 +1,49 @@
-# HVMPS Keypa
+# HVMPS Keypa - Official Releases
 
-Official releases and auto-update feed for **Keypa**, the Windows 11 on-screen keystroke, shortcut, mouse, gamepad, MIDI, screen zoom, vignette, and screen annotation overlay built by **HeroVibes Ltd. / HVMPS (HV Media Production Studios)**.
+**HVMPS Keypa** is a lightweight, dark-minimalist on-screen keystroke, shortcut, mouse, gamepad, MIDI, screen zoom, vignette, and screen annotation overlay for Windows 11, built by **HVMPS (HV Media Production Studios)**.
+
+This repository hosts compiled Windows installers, release metadata, and cryptographic `SHA-256` verification manifests for Keypa's in-app updater. Source code, private signing keys, and licensing infrastructure are maintained privately.
+
+- **Website**: [hvmps.com](https://hvmps.com)
+- **Keypa Pro**: [hvmps.store/products/keypa-pro](https://hvmps.store/products/keypa-pro)
+- **Support**: [support@hvmps.com](mailto:support@hvmps.com)
 
 ---
 
-## Downloads
+## Download & Update Channels
 
-Download the latest installer (`Keypa-win-stable-Setup.exe`) or portable ZIP (`Keypa-win-stable-Portable.zip`) directly from the **Releases** page:
+1. **Official Releases (`Latest` badge)**
+   - Recommended for everyday use. Delivered automatically to users on Keypa's **Official Releases** update channel.
+   - Download `Keypa-win-stable-Setup.exe` from the latest stable release on the **Releases** page.
+2. **Beta Pre-releases (`Pre-release` badge)**
+   - Early previews for testing upcoming features and fixes. Delivered automatically when **Beta Versions** is selected in **Keypa Settings -> Updates**.
+   - Download `Keypa-win-beta-Setup.exe` from the latest pre-release if installing manually.
 
-- **Latest Release**: https://github.com/HeroVibes/keypa-releases/releases/latest
-- **All Releases (Official & Beta)**: https://github.com/HeroVibes/keypa-releases/releases
+Keypa checks this repository over HTTPS and applies verified updates in the background via Velopack.
 
-> **Windows SmartScreen Note**: Early releases before Microsoft download reputation settles may display the blue *"Windows protected your PC"* SmartScreen prompt. Click **More info** -> **Run anyway**, or verify the downloaded file's SHA-256 hash against the attached `SHA256SUMS.txt` manifest.
+---
 
-### Verifying Checksums (PowerShell)
+## File Integrity & Hash Verification
+
+Every release in this repository includes a **`SHA256SUMS.txt`** manifest generated automatically during the build process.
+
+- **Hash Algorithm**: `SHA-256` (256-bit Secure Hash Algorithm, FIPS 180-4).
+- **Cryptographic License Verification**: All Keypa Pro keys are signed using `ECDSA P-256` with `SHA-256`.
+- **Update Package Verification**: Release packages (`.nupkg`) include cryptographic hashes verified by Velopack prior to installation over TLS/HTTPS.
+
+### How to Verify a Downloaded Installer on Windows
+
+Run the following command in PowerShell in the folder where you downloaded the installer, and confirm the output matches the corresponding hash inside `SHA256SUMS.txt` on the same GitHub Release:
 
 ```powershell
 Get-FileHash .\Keypa-win-stable-Setup.exe -Algorithm SHA256
 ```
 
-Compare the printed hash with the matching entry in `SHA256SUMS.txt` from the same GitHub Release.
+If a downloaded file's hash does not match `SHA256SUMS.txt` on the official `HVMPS` release page, delete the file immediately and contact [support@hvmps.com](mailto:support@hvmps.com).
 
 ---
 
-## What Keypa Does
+## License
 
-- **Real-Time Keycap & Shortcut Overlay**: Displays typed letters, words, grouped modifier chords (`Ctrl + Alt + Shift`), mouse clicks, Caps Lock state, and F-keys above every window with customizable fonts, keycap shapes, themes, shadows, and animations.
-- **Interactive On-Screen Placement**: Hold `Ctrl + Alt + Shift + Tab` at any time to adjust Keypa's overlay bounds, corner anchors, and edge margins directly on screen.
-- **Screen Vignette**: Subtle customizable spotlight/vignette fade tuned to keystroke visibility across multi-monitor setups.
-- **Screen Zoom (Pro)**: Smooth, eased, or cut magnification anchored at the cursor with Lock Position, Safe Lock (customizable deadzone boundaries & edge pan), or Follow Cursor modes, plus optional real-time magnification.
-- **Screen Annotations (Pro)**: Draw animated rectangles, circles, arrows, freehand strokes, and inline text labels directly over your screen or zoom view, with customizable stroke, glow, drop shadow, dashed/solid lines, and instant `Esc` clear.
-- **Gamepad & MIDI Chord Overlays (Pro)**: Live controller button prompts and MIDI piano note / chord detection for creator tutorials and streams.
-
----
-
-## Licensing & Support
-
-- **HVMPS Store**: https://hvmps.store/products/keypa-pro
-- **Website**: https://hvmps.com
-- **Support & Contact**: https://hvmps.com/contact | `support@hvmps.com`
-- **Security Policy**: See [SECURITY.md](SECURITY.md)
-- **License Terms**: Proprietary Software -- see [LICENSE](LICENSE)
+Copyright (c) 2026 HeroVibes Ltd. / HVMPS (HV Media Production Studios). All rights reserved.
+See [LICENSE](LICENSE) for full end-user terms.
