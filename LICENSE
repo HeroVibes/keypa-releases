@@ -1,0 +1,34 @@
+HVMPS Keypa - Proprietary Software License Agreement (EULA)
+Copyright (c) 2026 HeroVibes Ltd. / HVMPS (HV Media Production Studios). All rights reserved.
+
+This repository distributes official compiled installers, portable builds, and update
+packages for HVMPS Keypa ("the Software").
+
+1. License Grant (Free & Pro Tiers)
+   - Keypa Free Tier may be downloaded and used on Windows 11 for personal or commercial
+     production workflows at no cost, subject to the Free Tier feature set.
+   - Keypa Pro requires a valid KYPA- license key issued by HeroVibes Ltd. / HVMPS.
+     Each standard key permits activation on up to the licensed active Windows installs
+     specified at purchase; deactivating a device in Settings -> License releases its slot.
+
+2. Restrictions
+   - You may not redistribute, resell, sublicense, repackage, or host modified copies of
+     the Software or its installers without prior written authorization from HeroVibes Ltd.
+   - You may not reverse-engineer, decompile, circumvent license signature verification,
+     or remove copyright/branding notices, except where expressly permitted by applicable law.
+
+3. Privacy & Data Handling
+   - Keypa processes keyboard, mouse, gamepad, and MIDI state locally on your device solely
+     to render the on-screen overlay. No keystroke telemetry, analytics, or keylogs leave
+     your PC.
+   - License activation and release update checks communicate only with official HVMPS /
+     Cloudflare Workers endpoints and GitHub Releases (github.com/HeroVibes/keypa-releases).
+
+4. Disclaimer & Limitation of Liability
+   - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+     INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+     PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL HEROVIBES LTD. / HVMPS BE LIABLE FOR
+     ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM USE OF THE SOFTWARE.
+
+Contact: https://hvmps.com/contact | support@hvmps.com
+Store: https://hvmps.store/products/keypa-pro
